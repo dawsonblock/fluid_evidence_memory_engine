@@ -3,8 +3,6 @@ name: test
 permissions: read-all
 
 on:
-  push: {}
-  pull_request: {}
   workflow_dispatch: {}
 
 jobs:
